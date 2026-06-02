@@ -1,0 +1,13 @@
+body{
+    font-family:Arial;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.card{
+    background:white;
+    width:250px;
+    margin:20px auto;
+    padding:15px;
+    border-radius:10px;
+}
